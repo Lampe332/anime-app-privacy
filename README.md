@@ -22,6 +22,10 @@ The page loads nothing from third-party servers, sets no cookies and stores noth
 - No accounts or servers of our own, no ads, no analytics or tracking.
 - App data stays on the device. The app only connects to AniList, the episode metadata services, a public announcements file and addresses you enter; for the age check it uses Google Play Age Signals.
 
+## Lizenz / License
+
+Text: [CC0 1.0](LICENSE). Schrift / Font: Inter, [SIL OFL 1.1](fonts/OFL.txt).
+
 ## Kontakt / Contact
 
 Nick Schäfer · [nickschaefer508@gmail.com](mailto:nickschaefer508@gmail.com)
